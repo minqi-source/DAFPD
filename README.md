@@ -1,5 +1,4 @@
-# DAFPD - Distributed Asynchronous Federated Privacy Defense
-
+# 动态自适应联邦原型蒸馏 (Dynamic Adaptive Federated Prototype Distillation - DAFPD)
 
 
 - `main.py` - 主程序入口
